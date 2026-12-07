@@ -1,0 +1,290 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>الأحمدي للإستثمار الزراعي</title>
+<meta name="theme-color" content="#2e7d32"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="الأحمدي">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-192.png"><link rel="icon" href="icon-192.png">
+<style>
+:root{--bg:#f4f7f2;--card:#fff;--tx:#1d2b1f;--mu:#667568;--pr:#2e7d32;--pr2:#e3f1e4;--bd:#dbe3d8;--wa:#c62828;--ok:#2e7d32;color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121a14;--card:#1b261e;--tx:#e8f0e9;--mu:#9bab9d;--pr:#388e3c;--pr2:#243628;--bd:#2c3b2f;--wa:#ef5350;--ok:#66bb6a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121a14;--card:#1b261e;--tx:#e8f0e9;--mu:#9bab9d;--pr:#388e3c;--pr2:#243628;--bd:#2c3b2f;--wa:#ef5350;--ok:#66bb6a;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:120px}
+body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.6 system-ui,"Segoe UI",Tahoma,sans-serif;overflow-x:clip}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--pr);z-index:10}
+header{background:var(--pr);color:#fff;padding:10px 14px;position:sticky;top:env(safe-area-inset-top,0px);z-index:9}
+.hd{display:flex;justify-content:space-between;align-items:center;gap:8px;font-weight:700;font-size:17px}
+#st{font-size:12px;font-weight:400;opacity:.9;white-space:nowrap}
+#sbar{display:flex;gap:6px;align-items:center;margin-top:6px;font-size:13px}
+#sbar select{background:rgba(255,255,255,.15);color:#fff;border:1px solid rgba(255,255,255,.35);padding:4px 8px;font-size:14px;width:auto;flex:1}
+#sbar select option{color:#000}
+main{padding:12px 12px 96px;max-width:760px;margin:auto}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px;margin-bottom:12px}
+input,select,textarea{width:100%;padding:9px;border:1px solid var(--bd);border-radius:8px;background:var(--bg);color:var(--tx);font:inherit;font-size:16px}
+label{display:block;font-size:13px;color:var(--mu);margin:8px 0 3px}
+.g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.btn{background:var(--pr);color:#fff;border:0;border-radius:8px;padding:11px 14px;cursor:pointer;width:100%;margin-top:10px;font:inherit;font-weight:700;display:block;text-align:center;text-decoration:none}
+.btn.alt{background:var(--pr2);color:var(--tx)}.btn:disabled{opacity:.6}
+.sm{width:auto;display:inline-block;padding:4px 10px;margin:0;background:var(--wa);font-size:12px;min-height:30px}
+.sm.e{background:var(--pr2);color:var(--tx)}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.mu{color:var(--mu);font-size:13px}.w{overflow-x:auto}.warn{border-color:var(--wa)}.edit{border:2px solid var(--pr)}
+.kpi b{display:block;font-size:18px}.neg{color:var(--wa)}.pos{color:var(--ok)}
+table{border-collapse:collapse;width:100%;font-size:13px}th,td{border-bottom:1px solid var(--bd);padding:6px 8px;text-align:right;white-space:nowrap}th{background:var(--pr2)}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:var(--card);border-top:1px solid var(--bd);padding-bottom:env(safe-area-inset-bottom,0px);z-index:9}
+nav button{flex:1;border:0;background:none;color:var(--mu);padding:7px 1px;font:inherit;font-size:10.5px;cursor:pointer}nav button.on{color:var(--pr);font-weight:700}
+.bar{display:flex;align-items:center;gap:8px;margin:5px 0;font-size:13px}.bar>span:first-child{width:118px;flex:none;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bar i{display:block;height:14px;border-radius:4px;background:var(--pr)}.bar i.r{background:#f9a825}.bar .t{flex:1;background:var(--pr2);border-radius:4px}.bar>span:last-child{width:84px;flex:none;text-align:left;font-variant-numeric:tabular-nums}
+#out h4{margin:14px 0 4px;color:var(--pr);font-size:15px}#out .li{padding-right:6px}#out{line-height:1.85}
+.q{background:var(--pr2);border-radius:10px;padding:8px 10px;margin:10px 0 4px;font-weight:600}
+#toast{position:fixed;left:50%;bottom:84px;transform:translateX(-50%);background:var(--tx);color:var(--bg);padding:10px 16px;border-radius:10px;font-size:14px;z-index:20;opacity:0;pointer-events:none;transition:opacity .2s;max-width:90vw;text-align:center}
+#toast.show{opacity:1}#toast.bad{background:var(--wa);color:#fff}
+#dlg{position:fixed;inset:0;background:rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center;z-index:30;padding:16px}
+#dlg[hidden]{display:none}#dlg .card{max-width:360px;width:100%;margin:0}
+@media (prefers-reduced-motion:reduce){#toast{transition:none}}
+</style></head><body>
+<header><div class="hd"><span>🌾 الأحمدي للإستثمار الزراعي</span><span id="st">جاري التحميل…</span></div><div id="sbar"></div></header>
+<main id="app"></main><nav id="nav"></nav>
+<div id="toast" role="status" aria-live="polite"></div>
+<div id="dlg" hidden><div class="card" role="dialog" aria-modal="true"><p id="dlgMsg" style="margin:0"></p><div class="g"><button class="btn" id="dlgOk" style="background:var(--wa)">تأكيد</button><button class="btn alt" onclick="$('#dlg').hidden=true">إلغاء</button></div></div></div>
+<script>
+const CATS=['تجهيز الأرض','شتلات','سماد','مبيدات','ري','عمالة','حصاد','نقل','إيجار','نثريات'],K='ahmadi_v1',COLS=['crops','exp','tasks','hv','partners','seasons'];
+let S={crops:[],exp:[],tasks:[],hv:[],partners:[],seasons:[],set:{margin:20,split:'area'}},tab='crops',per='all',busy=false,ed=null,chat=[],live='';
+let db=null,mode='loading',fresh={},offer=false,local0=null,dp=null;
+const inClaude=()=>!!(window.claude&&window.claude.use);
+try{const r=localStorage.getItem(K);if(r){S=Object.assign(S,JSON.parse(r));local0=JSON.parse(r)}}catch(e){}
+COLS.forEach(c=>{if(!Array.isArray(S[c]))S[c]=[]});
+const saveLocal=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(e){toast('مساحة التخزين على الجهاز اتملت، اعمل نسخة احتياطية',1)}};
+const $=s=>document.querySelector(s),V=id=>(($('#'+id)||{}).value||'').trim();
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6),fmt=n=>(Math.round((+n||0)*100)/100).toLocaleString('en-US'),r0=n=>Math.round(+n||0);
+const today=()=>new Date(Date.now()-new Date().getTimezoneOffset()*6e4).toISOString().slice(0,10);
+const areaK=c=>c.unit==='فدان'?c.area*24:c.area,areaF=c=>c.unit==='فدان'?c.area:c.area/24;
+const cn=id=>id==='shared'?'تكلفة مشتركة':((S.crops.find(c=>c.id===id)||{}).name||'—');
+const sp=(v,t,l)=>`<option value="${esc(v)}" ${v===t?'selected':''}>${esc(l)}</option>`;
+
+/* ---------- رسايل وتأكيد ---------- */
+function toast(m,bad){const t=$('#toast');t.textContent=m;t.className=bad?'show bad':'show';clearTimeout(toast.h);toast.h=setTimeout(()=>t.className='',3500)}
+function ask(msg,ok){$('#dlgMsg').textContent=msg;$('#dlg').hidden=false;$('#dlgOk').onclick=()=>{$('#dlg').hidden=true;ok()}}
+
+/* ---------- المواسم ---------- */
+const seasons=()=>S.seasons.length?[...S.seasons].sort((a,b)=>(a.start||'').localeCompare(b.start||'')):[{id:'s0',name:'الموسم الحالي'}];
+const cur=()=>{const l=seasons();return l.some(s=>s.id===S.set.cur)?S.set.cur:l[l.length-1].id};
+const cS=c=>(c&&c.season)||'s0';
+const eS=e=>e.season||(e.crop==='shared'?'s0':cS(S.crops.find(c=>c.id===e.crop)));
+const crops=(sid=cur())=>S.crops.filter(c=>cS(c)===sid);
+const sName=id=>(seasons().find(s=>s.id===id)||{}).name||'—';
+
+/* ---------- الحفظ ---------- */
+function status(){$('#st').textContent=mode==='online'?'☁️ محفوظ أونلاين':mode==='local'?'📱 محفوظ على الجهاز':'جاري التحميل…'}
+function fail(e){toast(e&&e.code==='quota_exceeded'?'المساحة المتاحة للبيانات اتملت':'ما اتحفظش أونلاين، جرّب تاني',1)}
+function canWrite(){if(mode==='loading'){toast('استنى ثواني لحد ما البيانات تتحمل');return false}return true}
+async function putMany(col,arr){if(!canWrite()||!arr.length)return;arr.forEach(o=>{const i=S[col].findIndex(x=>x.id===o.id);if(i<0)S[col].push(o);else S[col][i]=o});saveLocal();render();
+if(db)for(const o of arr){try{await db.collection(col).doc(o.id).set(o)}catch(e){fail(e);break}}}
+const put=(col,o)=>putMany(col,[o]);
+async function del(col,ids){if(!canWrite()||!ids.length)return;S[col]=S[col].filter(x=>!ids.includes(x.id));saveLocal();render();
+if(db)for(const id of ids){try{await db.collection(col).doc(id).delete()}catch(e){fail(e);break}}}
+async function putSet(){if(!canWrite())return;saveLocal();render();if(db)try{await db.doc('cfg/main').set(S.set)}catch(e){fail(e)}}
+
+async function connect(){let d=null;try{d=inClaude()&&await window.claude.use('db')}catch(e){}
+if(!d){mode='local';status();render(true);return}
+db=d;mode='online';status();
+const tm=setTimeout(()=>{if(COLS.some(c=>!fresh[c]))toast('مش قادر أوصل للبيانات أونلاين دلوقتي، ممكن اللي ظاهر يكون قديم',1)},10000);
+const done=()=>{if(COLS.every(c=>fresh[c])){clearTimeout(tm);offer=!!(local0&&COLS.every(c=>!S[c].length)&&COLS.some(c=>(local0[c]||[]).length))}};
+COLS.forEach(c=>db.collection(c).onSnapshot(s=>{S[c]=s.docs.map(x=>Object.assign({},x.data()));if(!s.metadata.fromCache)fresh[c]=1;done();if(!offer)saveLocal();render(true)},()=>{fresh[c]=1;done();toast('حصلت مشكلة في تحميل البيانات',1)}));
+db.doc('cfg/main').onSnapshot(s=>{if(s.exists){S.set=Object.assign({margin:20,split:'area'},s.data());render(true)}},()=>{});
+render(true)}
+
+/* ---------- استيراد / نسخة احتياطية ---------- */
+const okId=x=>typeof x==='string'&&/^[A-Za-z0-9_-]{1,60}$/.test(x);
+function clean(D){const o={};COLS.forEach(c=>o[c]=[]);if(!D||typeof D!=='object')return o;const s=v=>v==null?'':String(v).slice(0,300),n=v=>+v||0,A=k=>Array.isArray(D[k])?D[k]:[],I=x=>okId(x)?x:uid();
+const sids={s0:'s0'};A('seasons').forEach(x=>{if(!x||!x.name)return;const id=I(x.id);sids[x.id]=id;o.seasons.push({id,name:s(x.name),start:s(x.start)})});const sv=v=>sids[v]||(v?undefined:'s0');
+const ids={};A('crops').forEach(c=>{if(!c||!c.name)return;const id=I(c.id);ids[c.id]=id;o.crops.push({id,name:s(c.name),area:n(c.area),unit:c.unit==='قيراط'?'قيراط':'فدان',plant:s(c.plant),exp:n(c.exp),season:sv(c.season)||'s0'})});
+A('exp').forEach(e=>{const cr=e&&(e.crop==='shared'?'shared':ids[e.crop]);if(!cr)return;o.exp.push({id:I(e.id),date:s(e.date)||today(),crop:cr,cat:s(e.cat)||'نثريات',amt:n(e.amt),qty:s(e.qty),wk:n(e.wk),note:s(e.note),season:sv(e.season)||(cr==='shared'?'s0':undefined)})});
+A('tasks').forEach(t=>{if(!t||!ids[t.crop])return;o.tasks.push({id:I(t.id),crop:ids[t.crop],type:s(t.type),date:s(t.date),done:!!t.done})});
+A('hv').forEach(h=>{if(!h||!ids[h.crop])return;o.hv.push({id:I(h.id),crop:ids[h.crop],date:s(h.date),qty:n(h.qty),price:n(h.price),trader:s(h.trader),paid:h.paid==null?n(h.qty)*n(h.price):n(h.paid)})});
+A('partners').forEach(p=>{if(!p||!p.name)return;o.partners.push({id:I(p.id),name:s(p.name),capital:n(p.capital),pct:n(p.pct),note:s(p.note)})});
+o.exp.forEach(e=>{if(e.season===undefined)delete e.season});
+if(D.set&&typeof D.set==='object')o.set={margin:n(D.set.margin)||20,split:D.set.split==='eq'?'eq':'area'};return o}
+function load(D){const o=clean(D),tot=COLS.reduce((a,c)=>a+o[c].length,0);if(!o.crops.length)return toast('الملف ما فيهوش محاصيل',1);
+ask(`هيتضاف ${o.crops.length} محصول و${o.exp.length} مصروف و${o.tasks.length} موعد و${o.hv.length} حصاد/بيع و${o.partners.length} شريك. نكمل؟`,async()=>{offer=false;toast('جاري الحفظ… ('+tot+' عنصر)');
+for(const c of COLS)await putMany(c,o[c]);if(o.set){S.set=Object.assign({},S.set,o.set);await putSet()}toast('تم ✅')})}
+function imp(f){if(!f)return;const r=new FileReader();r.onload=()=>{try{load(JSON.parse(r.result))}catch(e){toast('الملف ده مش نسخة احتياطية صالحة',1)}};r.readAsText(f)}
+async function dl(f,d,type){if(inClaude()){try{const x=await window.claude.use('downloads');if(!x)return toast('التحميل مش متاح هنا',1);await x.save({filename:f,data:d})}catch(e){toast('التحميل اتلغى أو ما اشتغلش',1)}return}
+const b=new Blob([d],{type:type||'application/octet-stream'});
+try{if(navigator.canShare&&/Android|iPhone|iPad/i.test(navigator.userAgent)){const file=new File([b],f,{type:b.type});if(navigator.canShare({files:[file]})){await navigator.share({files:[file],title:f});return true}}}catch(e){if(e&&e.name==='AbortError')return}
+const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=f;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1000);return true}
+const csv=rows=>'﻿'+rows.map(r=>r.map(v=>'"'+String(v==null?'':v).replace(/"/g,'""')+'"').join(',')).join('\n');
+function expCSV(){dl('masrofat.csv',csv([['الموسم','التاريخ','المحصول','البند','المبلغ','الكمية','العمالة','ملاحظة'],...S.exp.map(e=>[sName(eS(e)),e.date,cn(e.crop),e.cat,e.amt,e.qty,e.wk,e.note])]),'text/csv')}
+function salesCSV(){dl('mabi3at.csv',csv([['التاريخ','المحصول','التاجر','الكمية كجم','سعر الكيلو','الإجمالي','المدفوع','الباقي'],...S.hv.map(h=>[h.date,cn(h.crop),h.trader,h.qty,h.price,h.qty*h.price,paidH(h),h.qty*h.price-paidH(h)])]),'text/csv')}
+async function bk(){const ok=await dl('ahmadi-backup-'+today()+'.json',JSON.stringify(S),'application/json');if(ok!==false){try{localStorage.setItem('ahmadi_bk',today())}catch(e){}}}
+
+/* ---------- الحسابات ---------- */
+function inR(d,p){if(p==='all')return true;const t=today();if(p==='month')return (d||'').slice(0,7)===t.slice(0,7);const a=new Date(t);a.setDate(a.getDate()-6);return d>=a.toISOString().slice(0,10)&&d<=t}
+function calc(p,sid=cur()){const cs=crops(sid),by={},rows=cs.map(c=>(by[c.id]={c,cat:Object.fromEntries(CATS.map(k=>[k,0])),direct:0,sh:0,wk:0}));let shared=0;
+const ex=S.exp.filter(e=>eS(e)===sid&&inR(e.date,p)&&(e.crop==='shared'||by[e.crop]));
+ex.forEach(e=>{if(e.crop==='shared')shared+=e.amt;else{const r=by[e.crop];r.cat[e.cat]=(r.cat[e.cat]||0)+e.amt;r.direct+=e.amt;if(e.cat==='عمالة')r.wk+=+e.wk||0}});
+const ar=S.set.split==='area',tot=ar?rows.reduce((a,r)=>a+areaK(r.c),0):rows.length;
+rows.forEach(r=>{r.sh=tot?shared*((ar?areaK(r.c):1)/tot):0;r.total=r.direct+r.sh});
+return{rows,shared,total:ex.reduce((a,e)=>a+e.amt,0),ex}}
+const paidH=h=>h.paid==null?h.qty*(h.price||0):+h.paid||0;
+const hvOf=id=>S.hv.filter(h=>h.crop===id),kg=id=>hvOf(id).reduce((a,h)=>a+h.qty,0),rev=id=>hvOf(id).reduce((a,h)=>a+h.qty*(h.price||0),0),paid=id=>hvOf(id).reduce((a,h)=>a+paidH(h),0);
+const sTot=sid=>{const A=calc('all',sid),cs=crops(sid),rv=cs.reduce((a,c)=>a+rev(c.id),0),pd=cs.reduce((a,c)=>a+paid(c.id),0);return{cost:A.total,rev:rv,net:rv-A.total,due:rv-pd,area:cs.reduce((a,c)=>a+areaF(c),0),n:cs.length}};
+const opts=(sh,sel)=>crops().map(c=>sp(c.id,sel,c.name)).join('')+(sh?sp('shared',sel,'تكلفة مشتركة (كل محاصيل الموسم)'):'');
+function shares(){const P=S.partners,cap=P.reduce((a,p)=>a+(+p.capital||0),0),fixed=P.some(p=>+p.pct>0);return P.map(p=>({p,pct:fixed?(+p.pct||0):(cap?(+p.capital||0)/cap*100:0)}))}
+
+/* ---------- العرض ---------- */
+const TABS=[['crops','🌱','المحاصيل'],['exp','💰','المصاريف'],['tasks','⏰','المواعيد'],['prod','📦','الإنتاج والبيع'],['part','🤝','الشركاء'],['rep','📊','التقارير'],['ai','🤖','التحليل']];
+function go(t){tab=t;ed=null;render();scrollTo(0,0)}
+function edit(col,id){ed={col,id};render();const f=$('#f_'+col);if(f)f.scrollIntoView({behavior:'smooth',block:'start'})}
+const EI=col=>ed&&ed.col===col?S[col].find(x=>x.id===ed.id):null;
+const btns=(col,it,save)=>`<button class="btn" onclick="${save}()">${it?'حفظ التعديل':'حفظ'}</button>${it?`<button class="btn alt" onclick="ed=null;render()">إلغاء التعديل</button>`:''}`;
+const acts=(col,id,delf)=>`<span style="white-space:nowrap"><button class="btn sm e" onclick="edit('${col}','${esc(id)}')" aria-label="تعديل">✏️</button> <button class="btn sm" onclick="${delf}('${esc(id)}')" aria-label="حذف">🗑</button></span>`;
+function render(keep){const vals={},f=document.activeElement&&document.activeElement.id;
+if(keep)document.querySelectorAll('#app input[id],#app select[id],#app textarea[id]').forEach(e=>{if(e.type!=='file')vals[e.id]=e.value});
+$('#nav').innerHTML=TABS.map(t=>`<button class="${t[0]===tab?'on':''}" onclick="go('${t[0]}')"><div style="font-size:18px">${t[1]}</div>${t[2]}</button>`).join('');
+const c=cur();$('#sbar').innerHTML=`<span>الموسم:</span><select aria-label="الموسم" onchange="S.set.cur=this.value;putSet()">${seasons().map(s=>sp(s.id,c,s.name)).join('')}</select>`;
+$('#app').innerHTML=({crops:vCrops,exp:vExp,tasks:vTasks,prod:vProd,part:vPart,rep:vRep,ai:vAi})[tab]();
+if(keep){for(const id in vals){const e=$('#'+id);if(!e)continue;if(e.tagName==='SELECT'&&![...e.options].some(o=>o.value===vals[id]))continue;e.value=vals[id]}if(f&&$('#'+f))$('#'+f).focus()}
+if(tab==='ai'&&busy)showLive()}
+
+function installCard(){if(inClaude()||matchMedia('(display-mode: standalone)').matches||navigator.standalone||localStorage.getItem('ahmadi_noinst'))return '';
+const ios=/iPhone|iPad|iPod/i.test(navigator.userAgent);
+return `<div class="card"><div class="row"><b>📲 ثبّت التطبيق على موبايلك</b><button class="btn sm e" onclick="try{localStorage.setItem('ahmadi_noinst',1)}catch(e){};render()">إخفاء</button></div>`+(dp?`<button class="btn" onclick="dp.prompt();dp=null">تثبيت الآن</button>`:ios?`<div class="mu">من Safari: دوس زرار المشاركة ⬆️ وبعدين "إضافة إلى الشاشة الرئيسية".</div>`:`<div class="mu">من قائمة المتصفح (⋮) اختار "تثبيت التطبيق" أو "إضافة إلى الشاشة الرئيسية".</div>`)+`</div>`}
+function bkCard(){if(inClaude()||!S.crops.length)return '';let d='';try{d=localStorage.getItem('ahmadi_bk')||''}catch(e){}const old=!d||(new Date(today())-new Date(d))/864e5>7;
+return old?`<div class="card warn"><b>💾 اعمل نسخة احتياطية</b><div class="mu">بياناتك محفوظة على الموبايل ده بس. ${d?'آخر نسخة: '+esc(d):'لسه ما عملتش نسخة.'} لو التطبيق اتمسح أو غيرت الموبايل هتحتاجها.</div><button class="btn" onclick="bk()">نسخة احتياطية دلوقتي</button></div>`:''}
+
+function vCrops(){const A=calc('all'),T=sTot(cur()),it=EI('crops');
+return installCard()+bkCard()+(offer?`<div class="card warn"><b>لقيت بيانات قديمة محفوظة على الجهاز ده</b><div class="mu">ارفعها أونلاين عشان تظهر على أي جهاز تفتح منه.</div><button class="btn" onclick="load(local0)">ارفع البيانات القديمة</button></div>`:'')+
+`<div class="card"><div class="g3 kpi"><div><span class="mu">التكلفة</span><b>${fmt(T.cost)}</b></div><div><span class="mu">الإيرادات</span><b>${fmt(T.rev)}</b></div><div><span class="mu">الصافي</span><b class="${T.net<0?'neg':'pos'}">${fmt(T.net)}</b></div></div>${T.due>0?`<div class="mu">مديونيات عند التجار: <b>${fmt(T.due)} ج</b></div>`:''}</div>`+
+A.rows.map(r=>`<div class="card"><div class="row"><b>${esc(r.c.name)}</b>${acts('crops',r.c.id,'delCrop')}</div><div class="mu">المساحة: ${esc(r.c.area)} ${esc(r.c.unit)}${r.c.plant?' · الزراعة: '+esc(r.c.plant):''}${r.c.exp?' · إنتاج متوقع: '+fmt(r.c.exp)+' كجم':''}</div><div>التكلفة: <b>${fmt(r.total)} ج</b> <span class="mu">(مباشرة ${fmt(r.direct)} + مشتركة ${fmt(r.sh)})</span></div><div>الإيراد: ${fmt(rev(r.c.id))} ج · الصافي: <b class="${rev(r.c.id)-r.total<0?'neg':'pos'}">${fmt(rev(r.c.id)-r.total)} ج</b></div></div>`).join('')+
+`<div class="card ${it?'edit':''}" id="f_crops"><b>${it?'تعديل محصول':'إضافة محصول'}</b><label>اسم المحصول</label><input id="c_n" list="vg" placeholder="مثال: طماطم" value="${esc(it?it.name:'')}"><datalist id="vg">${['طماطم','خيار','فلفل','كوسة','باذنجان','خس','بصل','بطاطس','فاصوليا','بطيخ','كنتالوب','قمح','ذرة','برسيم'].map(x=>`<option>${x}</option>`).join('')}</datalist><div class="g"><div><label>المساحة</label><input id="c_a" type="number" step="any" inputmode="decimal" value="${it?esc(it.area):''}"></div><div><label>الوحدة</label><select id="c_u">${['فدان','قيراط'].map(u=>sp(u,it?it.unit:'فدان',u)).join('')}</select></div><div><label>تاريخ الزراعة</label><input id="c_p" type="date" value="${esc(it?it.plant:today())}"></div><div><label>إنتاج متوقع (كجم) - اختياري</label><input id="c_e" type="number" step="any" inputmode="decimal" value="${it&&it.exp?esc(it.exp):''}"></div></div>${btns('crops',it,'saveCrop')}</div>`}
+function saveCrop(){if(!canWrite())return;const it=EI('crops'),n=V('c_n'),a=+V('c_a');if(!n||!(a>0))return toast('اكتب اسم المحصول والمساحة',1);
+put('crops',Object.assign({},it||{id:uid(),season:cur()},{name:n,area:a,unit:V('c_u'),plant:V('c_p'),exp:+V('c_e')||0}));ed=null;render();toast(it?'اتعدّل ✅':'اتحفظ المحصول ✅')}
+function delCrop(id){ask('حذف المحصول "'+cn(id)+'" وكل مصاريفه ومواعيده وإنتاجه؟',async()=>{const rel=k=>S[k].filter(x=>x.crop===id).map(x=>x.id);const e=rel('exp'),t=rel('tasks'),h=rel('hv');await del('crops',[id]);await del('exp',e);await del('tasks',t);await del('hv',h);toast('اتحذف')})}
+
+function vExp(){if(!crops().length)return '<div class="card">أضف محصول للموسم ده الأول من تبويب المحاصيل.</div>';const it=EI('exp'),sid=cur(),td=S.exp.filter(e=>e.date===today()&&eS(e)===sid).reduce((a,e)=>a+e.amt,0),L=S.exp.filter(e=>eS(e)===sid).sort((a,b)=>b.date.localeCompare(a.date));
+return `<div class="card ${it?'edit':''}" id="f_exp"><b>${it?'تعديل مصروف':'تسجيل مصروف'}</b> <span class="mu">(النهارده: ${fmt(td)} ج)</span><div class="g"><div><label>التاريخ</label><input id="e_d" type="date" value="${esc(it?it.date:today())}"></div><div><label>المحصول</label><select id="e_c">${opts(1,it?it.crop:'')}</select></div><div><label>البند</label><select id="e_k">${CATS.map(c=>sp(c,it?it.cat:'',c)).join('')}</select></div><div><label>المبلغ (ج)</label><input id="e_m" type="number" step="any" inputmode="decimal" value="${it?esc(it.amt):''}"></div><div><label>الكمية (مثال: 2000 شتلة)</label><input id="e_q" value="${esc(it?it.qty:'')}"></div><div><label>عدد العمالة (يومية)</label><input id="e_w" type="number" inputmode="numeric" value="${it&&it.wk?esc(it.wk):''}"></div></div><label>ملاحظة</label><input id="e_n" value="${esc(it?it.note:'')}">${btns('exp',it,'saveExp')}</div>`+
+`<div class="card"><b>مصاريف الموسم (${L.length})</b><div class="w"><table><tr><th>التاريخ</th><th>المحصول</th><th>البند</th><th>المبلغ</th><th>تفاصيل</th><th></th></tr>${L.slice(0,60).map(e=>`<tr><td>${esc(e.date)}</td><td>${esc(cn(e.crop))}</td><td>${esc(e.cat)}</td><td>${fmt(e.amt)}</td><td>${esc([e.qty,e.wk?e.wk+' عامل':'',e.note].filter(Boolean).join(' · '))}</td><td>${acts('exp',e.id,'delE')}</td></tr>`).join('')}</table></div>${L.length>60?'<div class="mu">ظاهر آخر 60 بس. الكل في تصدير CSV من التقارير.</div>':''}</div>`}
+function saveExp(){if(!canWrite())return;const it=EI('exp'),m=+V('e_m');if(!(m>0))return toast('اكتب المبلغ',1);const c=V('e_c');
+const o=Object.assign({},it||{id:uid()},{date:V('e_d')||today(),crop:c,cat:V('e_k'),amt:m,qty:V('e_q'),wk:+V('e_w')||0,note:V('e_n')});if(c==='shared')o.season=cur();else delete o.season;
+put('exp',o);ed=null;render();toast(it?'اتعدّل ✅':'اتسجل المصروف ✅')}
+function delE(id){const e=S.exp.find(x=>x.id===id);if(e)ask(`حذف مصروف ${fmt(e.amt)} ج (${e.cat}) بتاريخ ${e.date}؟`,()=>del('exp',[id]))}
+
+function vTasks(){if(!crops().length)return '<div class="card">أضف محصول للموسم ده الأول.</div>';const t=today(),ids=new Set(crops().map(c=>c.id)),T=S.tasks.filter(x=>ids.has(x.crop)),due=T.filter(x=>!x.done&&x.date<=t),it=EI('tasks');
+return (due.length?`<div class="card warn"><b>⏰ مواعيد مستحقة (${due.length})</b>${due.map(x=>`<div class="row"><span>${x.date<t?'⚠️ متأخر':'النهارده'}: ${esc(x.type)} - ${esc(cn(x.crop))}</span><button class="btn sm e" onclick="doneT('${esc(x.id)}')">✓ تم</button></div>`).join('')}</div>`:'')+
+`<div class="card ${it?'edit':''}" id="f_tasks"><b>${it?'تعديل موعد':'جدولة موعد'}</b><div class="g"><div><label>المحصول</label><select id="t_c">${opts(0,it?it.crop:'')}</select></div><div><label>النوع</label><select id="t_t">${['ري','تسميد','رش','حصاد','عزيق','أخرى'].map(x=>sp(x,it?it.type:'',x)).join('')}</select></div><div><label>${it?'التاريخ':'أول موعد'}</label><input id="t_d" type="date" value="${esc(it?it.date:t)}"></div>${it?'':`<div><label>تكرار كل (يوم) - 0 مرة واحدة</label><input id="t_e" type="number" inputmode="numeric" value="0"></div>`}</div>${it?'':`<label>عدد المرات</label><input id="t_n" type="number" inputmode="numeric" value="1">`}${btns('tasks',it,'saveT')}</div>`+
+`<div class="card"><b>الجدول</b><div class="w"><table><tr><th></th><th>التاريخ</th><th>المحصول</th><th>النوع</th><th></th></tr>${[...T].sort((a,b)=>a.date.localeCompare(b.date)).map(x=>`<tr style="${x.done?'opacity:.5':''}"><td><input type="checkbox" style="width:auto" aria-label="تم" ${x.done?'checked':''} onchange="doneT('${esc(x.id)}')"></td><td>${esc(x.date)}</td><td>${esc(cn(x.crop))}</td><td>${esc(x.type)}</td><td>${acts('tasks',x.id,'delT')}</td></tr>`).join('')}</table></div></div>`}
+function saveT(){if(!canWrite())return;const it=EI('tasks');if(it){put('tasks',Object.assign({},it,{crop:V('t_c'),type:V('t_t'),date:V('t_d')||it.date}));ed=null;render();return toast('اتعدّل ✅')}
+const e=+V('t_e')||0,n=Math.min(Math.max(+V('t_n')||1,1),60),arr=[];let d=new Date(V('t_d')||today());for(let i=0;i<n;i++){arr.push({id:uid(),crop:V('t_c'),type:V('t_t'),date:d.toISOString().slice(0,10),done:false});if(!e)break;d.setDate(d.getDate()+e)}putMany('tasks',arr);toast('اتضاف للجدول ✅')}
+function doneT(id){const x=S.tasks.find(z=>z.id===id);if(x)put('tasks',Object.assign({},x,{done:!x.done}))}
+function delT(id){const x=S.tasks.find(z=>z.id===id);if(x)ask(`حذف موعد ${x.type} يوم ${x.date}؟`,()=>del('tasks',[id]))}
+
+function vProd(){if(!crops().length)return '<div class="card">أضف محصول للموسم ده الأول.</div>';const A=calc('all'),m=S.set.margin,it=EI('hv'),ids=new Set(crops().map(c=>c.id)),H=S.hv.filter(h=>ids.has(h.crop)),tr={};
+H.forEach(h=>{const k=h.trader||'بدون اسم تاجر',t=tr[k]=tr[k]||{q:0,v:0,p:0};t.q+=h.qty;t.v+=h.qty*(h.price||0);t.p+=paidH(h)});
+return `<div class="card ${it?'edit':''}" id="f_hv"><b>${it?'تعديل حصاد / بيعة':'تسجيل حصاد أو بيعة'}</b><div class="g"><div><label>المحصول</label><select id="h_c">${opts(0,it?it.crop:'')}</select></div><div><label>التاريخ</label><input id="h_d" type="date" value="${esc(it?it.date:today())}"></div><div><label>الكمية (كجم)</label><input id="h_q" type="number" step="any" inputmode="decimal" value="${it?esc(it.qty):''}"></div><div><label>سعر بيع الكيلو (فاضي = لسه ما اتباعش)</label><input id="h_p" type="number" step="any" inputmode="decimal" value="${it&&it.price?esc(it.price):''}"></div><div><label>اسم التاجر / السوق</label><input id="h_t" list="trs" value="${esc(it?it.trader:'')}"><datalist id="trs">${[...new Set(S.hv.map(h=>h.trader).filter(Boolean))].map(x=>`<option>${esc(x)}</option>`).join('')}</datalist></div><div><label>المدفوع (فاضي = اتدفع كله)</label><input id="h_pd" type="number" step="any" inputmode="decimal" value="${it&&it.paid!=null&&it.paid!==it.qty*it.price?esc(it.paid):''}"></div></div>${btns('hv',it,'saveH')}</div>`+
+`<div class="card"><label>هامش الربح المطلوب %</label><input id="mg" type="number" inputmode="decimal" value="${m}" onchange="S.set.margin=+this.value||0;putSet()"></div>`+
+A.rows.map(r=>{const q=kg(r.c.id),basis=q||r.c.exp,be=basis?r.total/basis:0,rv=rev(r.c.id),f=areaF(r.c);return `<div class="card"><b>${esc(r.c.name)}</b><div>التكلفة: ${fmt(r.total)} ج · الإنتاج: ${fmt(q)} كجم${f&&q?' ('+fmt(q/f)+' كجم/فدان)':''} · الإيراد: ${fmt(rv)} ج</div>`+(basis?`<div>سعر التعادل للكيلو: <b>${fmt(be)} ج</b>${q?'':' <span class="mu">(تقديري من الإنتاج المتوقع)</span>'}</div><div>السعر المقترح بهامش ${m}%: <b class="pos">${fmt(be*(1+m/100))} ج/كجم</b></div>`:'<div class="mu">سجل الإنتاج أو الإنتاج المتوقع لحساب السعر.</div>')+`<div>الصافي: <b class="${rv-r.total<0?'neg':'pos'}">${fmt(rv-r.total)} ج</b></div></div>`}).join('')+
+(Object.keys(tr).length?`<div class="card"><b>التجار والمديونيات</b><div class="w"><table><tr><th>التاجر</th><th>كجم</th><th>قيمة البيع</th><th>المدفوع</th><th>الباقي</th></tr>${Object.entries(tr).map(([k,t])=>`<tr><td>${esc(k)}</td><td>${fmt(t.q)}</td><td>${fmt(t.v)}</td><td>${fmt(t.p)}</td><td class="${t.v-t.p>0?'neg':''}"><b>${fmt(t.v-t.p)}</b></td></tr>`).join('')}</table></div></div>`:'')+
+`<div class="card"><b>سجل الحصاد والمبيعات</b><div class="w"><table><tr><th>التاريخ</th><th>المحصول</th><th>كجم</th><th>السعر</th><th>التاجر</th><th>الباقي</th><th></th></tr>${[...H].sort((a,b)=>b.date.localeCompare(a.date)).map(h=>`<tr><td>${esc(h.date)}</td><td>${esc(cn(h.crop))}</td><td>${fmt(h.qty)}</td><td>${h.price?fmt(h.price):'—'}</td><td>${esc(h.trader||'')}</td><td>${fmt(h.qty*(h.price||0)-paidH(h))}</td><td>${acts('hv',h.id,'delH')}</td></tr>`).join('')}</table></div></div>`}
+function saveH(){if(!canWrite())return;const it=EI('hv'),q=+V('h_q');if(!(q>0))return toast('اكتب الكمية',1);const p=+V('h_p')||0,pd=V('h_pd');
+put('hv',Object.assign({},it||{id:uid()},{crop:V('h_c'),date:V('h_d')||today(),qty:q,price:p,trader:V('h_t'),paid:pd===''?q*p:+pd||0}));ed=null;render();toast(it?'اتعدّل ✅':'اتحفظ ✅')}
+function delH(id){const h=S.hv.find(x=>x.id===id);if(h)ask(`حذف تسجيل ${fmt(h.qty)} كجم ${cn(h.crop)} بتاريخ ${h.date}؟`,()=>del('hv',[id]))}
+
+function vPart(){const it=EI('partners'),sh=shares(),cap=S.partners.reduce((a,p)=>a+(+p.capital||0),0),sc=S.set.pScope||'season',net=sc==='all'?seasons().reduce((a,s)=>a+sTot(s.id).net,0):sTot(cur()).net,fixed=S.partners.some(p=>+p.pct>0),sumP=sh.reduce((a,x)=>a+x.pct,0);
+return `<div class="card ${it?'edit':''}" id="f_partners"><b>${it?'تعديل شريك':'إضافة شريك / مستثمر'}</b><div class="g"><div><label>الاسم</label><input id="p_n" value="${esc(it?it.name:'')}"></div><div><label>رأس المال المدفوع (ج)</label><input id="p_c" type="number" step="any" inputmode="decimal" value="${it?esc(it.capital):''}"></div><div><label>نسبة ثابتة % (اختياري)</label><input id="p_p" type="number" step="any" inputmode="decimal" value="${it&&it.pct?esc(it.pct):''}"></div><div><label>ملاحظة</label><input id="p_o" value="${esc(it?it.note:'')}"></div></div><div class="mu">لو ما كتبتش نسبة ثابتة، النصيب بيتحسب حسب رأس مال كل واحد.</div>${btns('partners',it,'saveP')}</div>`+
+(S.partners.length?`<div class="card"><div class="row"><b>توزيع الأرباح</b><select style="width:auto" onchange="S.set.pScope=this.value;putSet()">${sp('season',sc,'الموسم الحالي')}${sp('all',sc,'كل المواسم')}</select></div><div class="mu">إجمالي رأس المال: ${fmt(cap)} ج · ${net<0?'الخسارة':'الربح'} الصافي: <b class="${net<0?'neg':'pos'}">${fmt(net)} ج</b></div>${fixed&&Math.abs(sumP-100)>.01?`<div class="neg mu">مجموع النسب ${fmt(sumP)}% مش 100%</div>`:''}
+<div class="w"><table><tr><th>الشريك</th><th>رأس المال</th><th>النسبة</th><th>نصيبه من ${net<0?'الخسارة':'الربح'}</th><th>المستحق له</th><th></th></tr>${sh.map(({p,pct})=>`<tr><td>${esc(p.name)}</td><td>${fmt(p.capital)}</td><td>${fmt(pct)}%</td><td class="${net<0?'neg':'pos'}">${fmt(net*pct/100)}</td><td><b>${fmt((+p.capital||0)+net*pct/100)}</b></td><td>${acts('partners',p.id,'delP')}</td></tr>`).join('')}</table></div><div class="mu">المستحق = رأس المال + نصيبه من الربح (أو ناقص نصيبه من الخسارة).</div></div>`:'<div class="card mu">ضيف الشركاء ورأس مال كل واحد، والتطبيق يحسب نصيب كل شريك من الربح.</div>')}
+function saveP(){if(!canWrite())return;const it=EI('partners'),n=V('p_n');if(!n)return toast('اكتب اسم الشريك',1);put('partners',Object.assign({},it||{id:uid()},{name:n,capital:+V('p_c')||0,pct:+V('p_p')||0,note:V('p_o')}));ed=null;render();toast('اتحفظ ✅')}
+function delP(id){const p=S.partners.find(x=>x.id===id);if(p)ask('حذف الشريك '+p.name+'؟',()=>del('partners',[id]))}
+
+function bars(items,maxv,cls){const mx=maxv||Math.max(1,...items.map(x=>x[1]));return items.map(([l,v])=>`<div class="bar"><span title="${esc(l)}">${esc(l)}</span><span class="t"><i class="${cls||''}" style="width:${Math.max(0,Math.min(100,v/mx*100))}%"></i></span><span>${fmt(v)}</span></div>`).join('')}
+function vRep(){const sid=cur(),R=calc(per),by={},mo={},cat={};R.ex.forEach(e=>{by[e.date]=(by[e.date]||0)+e.amt;const m=(e.date||'').slice(0,7);mo[m]=(mo[m]||0)+e.amt;cat[e.cat]=(cat[e.cat]||0)+e.amt});
+const it=EI('seasons'),SS=seasons().map(s=>Object.assign({s},sTot(s.id))),mxCR=Math.max(1,...R.rows.map(r=>Math.max(r.total,rev(r.c.id))));
+return `<div class="card"><div class="g"><div><label>الفترة (جوه الموسم)</label><select onchange="per=this.value;render()">${sp('week',per,'آخر 7 أيام')}${sp('month',per,'الشهر الحالي')}${sp('all',per,'الموسم كله')}</select></div><div><label>توزيع التكلفة المشتركة</label><select onchange="S.set.split=this.value;putSet()">${sp('area',S.set.split,'حسب المساحة')}${sp('eq',S.set.split,'بالتساوي')}</select></div></div></div>`+
+`<div class="card"><b>تقرير الموسم: ${esc(sName(sid))}</b><div>إجمالي المصروفات: <b>${fmt(R.total)} ج</b> <span class="mu">(منها مشتركة ${fmt(R.shared)} ج)</span></div></div>`+
+(R.ex.length?`<div class="card"><b>المصاريف بالشهر</b>${bars(Object.keys(mo).sort().map(k=>[k,mo[k]]))}</div><div class="card"><b>المصاريف حسب البند</b>${bars(Object.entries(cat).sort((a,b)=>b[1]-a[1]).map(([k,v])=>[k+' '+Math.round(v/R.total*100)+'%',v]))}</div>`:'')+
+(R.rows.length?`<div class="card"><b>التكلفة مقابل الإيراد لكل محصول</b><div class="mu">🟩 تكلفة · 🟨 إيراد</div>${R.rows.map(r=>bars([[r.c.name,r.total]],mxCR)+bars([['',rev(r.c.id)]],mxCR,'r')).join('')}</div>`:'')+
+`<div class="card"><b>تكلفة كل محصول بالبنود</b><div class="w"><table><tr><th>المحصول</th>${CATS.map(c=>`<th>${c}</th>`).join('')}<th>مباشرة</th><th>نصيب مشترك</th><th>الإجمالي</th><th>للفدان</th><th>يوميات عمالة</th></tr>${R.rows.map(r=>`<tr><td>${esc(r.c.name)}</td>${CATS.map(c=>`<td>${fmt(r.cat[c])}</td>`).join('')}<td>${fmt(r.direct)}</td><td>${fmt(r.sh)}</td><td><b>${fmt(r.total)}</b></td><td>${areaF(r.c)?fmt(r.total/areaF(r.c)):'—'}</td><td>${r.wk}</td></tr>`).join('')}</table></div></div>`+
+`<div class="card"><b>المصروف اليومي</b><div class="w"><table>${Object.keys(by).sort().reverse().slice(0,31).map(d=>`<tr><td>${esc(d)}</td><td>${fmt(by[d])} ج</td></tr>`).join('')}</table></div></div>`+
+`<div class="card"><b>مقارنة المواسم</b><div class="w"><table><tr><th>الموسم</th><th>فدان</th><th>التكلفة</th><th>الإيراد</th><th>الصافي</th><th>العائد</th><th></th></tr>${SS.map(x=>`<tr><td>${esc(x.s.name)}</td><td>${fmt(x.area)}</td><td>${fmt(x.cost)}</td><td>${fmt(x.rev)}</td><td class="${x.net<0?'neg':'pos'}"><b>${fmt(x.net)}</b></td><td>${x.cost?fmt(x.net/x.cost*100)+'%':'—'}</td><td>${S.seasons.length?acts('seasons',x.s.id,'delS'):''}</td></tr>`).join('')}</table></div>
+<div id="f_seasons" class="${it?'edit':''}" style="margin-top:8px"><b>${it?'تعديل موسم':'بدء موسم جديد'}</b><div class="g"><div><label>اسم الموسم</label><input id="s_n" placeholder="مثال: صيفي 2027" value="${esc(it?it.name:'')}"></div><div><label>تاريخ البداية</label><input id="s_d" type="date" value="${esc(it?it.start:today())}"></div></div>${btns('seasons',it,'saveS')}</div></div>`+
+`<div class="card"><b>تصدير ونسخ احتياطي</b><div class="g"><button class="btn alt" onclick="expCSV()">المصاريف CSV</button><button class="btn alt" onclick="salesCSV()">المبيعات CSV</button></div><button class="btn" onclick="bk()">💾 نسخة احتياطية كاملة</button><label class="btn alt">📂 استرجاع نسخة احتياطية<input type="file" accept=".json,application/json" hidden onchange="imp(this.files[0]);this.value=''"></label><div class="mu">النسخة الاحتياطية فيها كل بياناتك. احتفظ بيها على واتساب أو Google Drive.</div></div>`}
+async function saveS(){if(!canWrite())return;const it=EI('seasons'),n=V('s_n');if(!n)return toast('اكتب اسم الموسم',1);
+if(!it&&!S.seasons.length)await put('seasons',{id:'s0',name:'الموسم الأول',start:(S.crops.map(c=>c.plant).filter(Boolean).sort()[0])||today()});
+const o=Object.assign({},it||{id:uid()},{name:n,start:V('s_d')||today()});await put('seasons',o);ed=null;if(!it){S.set.cur=o.id;await putSet()}toast(it?'اتعدّل ✅':'بدأ موسم جديد ✅')}
+function delS(id){if(S.crops.some(c=>cS(c)===id)||S.exp.some(e=>eS(e)===id))return toast('الموسم فيه بيانات، امسح محاصيله الأول',1);ask('حذف الموسم '+sName(id)+'؟',()=>del('seasons',[id]))}
+
+/* ---------- التحليل بالذكاء الاصطناعي ---------- */
+function metrics(sid=cur()){const A=calc('all',sid),m=S.set.margin,t=today(),T=sTot(sid);
+const cr=A.rows.map(r=>{const c=r.c,f=areaF(c),q=kg(c.id),rv=rev(c.id),pd=paid(c.id),sold=hvOf(c.id).filter(h=>h.price>0).reduce((a,h)=>a+h.qty,0),base=q||c.exp||0,be=base?r.total/base:null;
+return{المحصول:c.name,المساحة_فدان:+f.toFixed(2),تاريخ_الزراعة:c.plant||null,أيام_من_الزراعة:c.plant?Math.round((new Date(t)-new Date(c.plant))/864e5):null,
+الإنتاج_المتوقع_كجم:c.exp||null,المحصود_كجم:q,المباع_كجم:sold,الإنتاجية_كجم_للفدان:f&&q?r0(q/f):null,الإنتاجية_المتوقعة_للفدان:f&&c.exp?r0(c.exp/f):null,
+التكلفة_الإجمالية:r0(r.total),التكلفة_المباشرة:r0(r.direct),نصيب_المشترك:r0(r.sh),التكلفة_للفدان:f?r0(r.total/f):null,
+التكلفة_حسب_البند:Object.fromEntries(Object.entries(r.cat).filter(x=>x[1]).map(([k,v])=>[k,{المبلغ:r0(v),النسبة:r.direct?+(v/r.direct*100).toFixed(1):0}])),
+تكلفة_الكيلو_الفعلية:q?+(r.total/q).toFixed(2):null,سعر_التعادل_للكيلو:be&&+be.toFixed(2),أساس_التعادل:q?'إنتاج فعلي':c.exp?'إنتاج متوقع':'غير متاح',السعر_المقترح_بالهامش:be&&+(be*(1+m/100)).toFixed(2),
+متوسط_سعر_البيع:sold?+(rv/sold).toFixed(2):null,الإيراد:r0(rv),الصافي:r0(rv-r.total),العائد_على_التكلفة_بالمئة:r.total?+((rv-r.total)/r.total*100).toFixed(1):null,مديونيات_عند_التجار:r0(rv-pd),يوميات_العمالة:r.wk}});
+const mo={};A.ex.forEach(e=>{const k=(e.date||'').slice(0,7);mo[k]=r0((mo[k]||0)+e.amt)});
+const ids=new Set(crops(sid).map(c=>c.id)),tr={};S.hv.filter(h=>ids.has(h.crop)).forEach(h=>{const k=h.trader||'غير محدد',x=tr[k]=tr[k]||{الكمية_كجم:0,القيمة:0,المدفوع:0};x.الكمية_كجم+=h.qty;x.القيمة+=r0(h.qty*(h.price||0));x.المدفوع+=r0(paidH(h))});
+const TK=S.tasks.filter(x=>ids.has(x.crop));
+return{تاريخ_اليوم:t,الموسم:sName(sid),العملة:'جنيه مصري',هامش_الربح_المطلوب_بالمئة:m,طريقة_توزيع_المشترك:S.set.split==='area'?'حسب المساحة':'بالتساوي',
+ملخص_الموسم:{عدد_المحاصيل:T.n,إجمالي_المساحة_فدان:+T.area.toFixed(2),إجمالي_التكلفة:r0(T.cost),منها_مشتركة:r0(A.shared),إجمالي_الإيراد:r0(T.rev),الصافي:r0(T.net),العائد_على_التكلفة_بالمئة:T.cost?+(T.net/T.cost*100).toFixed(1):null,مديونيات_عند_التجار:r0(T.due)},
+المحاصيل:cr,المصروف_الشهري:mo,التجار:tr,
+المواعيد:{مكتملة:TK.filter(x=>x.done).length,متأخرة:TK.filter(x=>!x.done&&x.date<t).map(x=>x.date+' '+x.type+' '+cn(x.crop)),القادمة_14_يوم:TK.filter(x=>!x.done&&x.date>=t&&(new Date(x.date)-new Date(t))/864e5<=14).map(x=>x.date+' '+x.type+' '+cn(x.crop))},
+الشركاء:shares().map(({p,pct})=>({الاسم:p.name,رأس_المال:r0(p.capital),النسبة_بالمئة:+pct.toFixed(1)})),
+مقارنة_المواسم:seasons().map(s=>{const x=sTot(s.id);return{الموسم:s.name,التكلفة:r0(x.cost),الإيراد:r0(x.rev),الصافي:r0(x.net),فدان:+x.area.toFixed(2)}})}}
+function buildPrompt(){return `أنت مستشار زراعي واقتصادي محترف، متخصص في زراعة الخضر والمحاصيل الحقلية في مصر وفي اقتصاديات المزرعة الصغيرة والمتوسطة. صاحب المشروع مستثمر زراعي، وعايز تحليل دقيق وعملي يعتمد عليه في قراراته.
+
+قواعد الدقة (مهمة جداً):
+- كل الأرقام في البيانات محسوبة بالفعل بدقة من سجلات المشروع. استخدمها كما هي ولا تعيد حسابها ولا تغيّرها.
+- أي رقم من خارج البيانات (معدلات إنتاجية أو تكلفة أو أسعار سوق معتادة في مصر) اذكره كنطاق تقريبي، وقل صراحة إنه تقدير عام وليس من بيانات المشروع، وإن الأسعار بتتغير بسرعة ولازم يراجعها مع سوق الجملة أو العبور أو تجار المنطقة.
+- لو بيانات ناقصة تمنع استنتاج معين، قول ده بوضوح بدل التخمين.
+- قارن الإنتاجية والتكلفة للفدان بالمعدلات المعتادة في مصر لنفس المحصول والعروة إن أمكن، مع ذكر عدم اليقين.
+
+اكتب بالعربية المصرية البسيطة الواضحة، بعناوين تبدأ بـ ## وبنقاط تبدأ بـ - ، ومن غير جداول. استخدم **للتأكيد** على الأرقام المهمة فقط. الأقسام:
+## الخلاصة
+3 إلى 5 نقاط: الوضع المالي العام، وأهم مشكلة، وأهم فرصة.
+## أداء كل محصول
+لكل محصول: التكلفة للفدان، الإنتاجية (فعلية أو متوقعة) مقارنة بالمعتاد، تكلفة الكيلو، الربحية والعائد.
+## التسعير
+لكل محصول: سعر التعادل والسعر المقترح بالهامش المطلوب، ونطاق تقريبي لسعر السوق المعتاد لنفس الموسم، والحد الأدنى اللي ما ينفعش يبيع تحته. لو مفيش إنتاج فعلي ولا متوقع، افترض إنتاجية واقعية للفدان وأعطِ 3 سيناريوهات (متشائم/متوقع/متفائل) واذكر الافتراض.
+## هيكل التكاليف وأماكن التوفير
+أكبر البنود ونسبتها، وأي بند نسبته غير طبيعية، وإجراءات عملية لتقليلها بأرقام تقريبية للتوفير.
+## زيادة الإنتاج
+نصايح فنية محددة لكل محصول حسب عمره بالأيام والموسم (تسميد، ري، مكافحة، حصاد).
+## السيولة والمديونيات
+المصروف الشهري واتجاهه، والفلوس المتأخرة عند التجار، وتحذيرات السيولة.
+## الشركاء
+لو فيه شركاء: نصيب كل واحد المتوقع، وأي ملاحظة على العدالة أو المخاطرة. لو مفيش، تجاهل القسم.
+## المخاطر والبيانات الناقصة
+## خطة الأسبوعين الجايين
+5 إجراءات مرتبة بالأولوية، كل إجراء في سطر وفيه السبب.
+
+البيانات (JSON):
+${JSON.stringify(metrics())}`}
+function md(t){return esc(t).split('\n').map(l=>{l=l.replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');if(/^#{1,4}\s/.test(l))return '<h4>'+l.replace(/^#+\s*/,'')+'</h4>';if(/^\s*[-•*]\s/.test(l))return '<div class="li">• '+l.replace(/^\s*[-•*]\s/,'')+'</div>';if(/^\s*\|/.test(l))return '<div class="mu">'+l+'</div>';return l.trim()?'<div>'+l+'</div>':''}).join('')}
+const KEY='ahmadi_key',getKey=()=>{try{return localStorage.getItem(KEY)||''}catch(e){return ''}};
+function showLive(){const o=$('#live');if(o)o.innerHTML=live?md(live):'<div class="mu">⏳ جاري التحليل… ممكن ياخد دقيقة.</div>'}
+async function callAPI(msgs){const r=await fetch('https://api.anthropic.com/v1/messages',{method:'POST',headers:{'content-type':'application/json','x-api-key':getKey(),'anthropic-version':'2026-10-21','anthropic-beta':'server-side-fallback-2026-07-01','anthropic-dangerous-direct-browser-access':'true'},
+body:JSON.stringify({model:'claude-opus-5-5',max_tokens:16000,output_config:{effort:'high'},fallbacks:'default',messages:msgs})});
+let j={};try{j=await r.json()}catch(e){}if(!r.ok)throw new Error(r.status===401?'المفتاح غلط أو منتهي':(j.error&&j.error.message)||('خطأ '+r.status));
+if(j.stop_reason==='refusal')throw new Error('الطلب اترفض، جرّب تصيغ السؤال بشكل تاني');return (j.content||[]).filter(b=>b.type==='text').map(b=>b.text).join('')}
+async function runAi(q){if(busy)return;if(!crops().length)return toast('أضف محصول وبيانات الأول',1);
+const msgs=q?[...chat,{role:'user',content:q+'\n\n(جاوب بالعربية المصرية البسيطة، بدقة واختصار، واعتمد على بيانات المشروع اللي فوق، ووضّح أي تقدير من خارجها.)'}]:[{role:'user',content:buildPrompt()}];
+let s=null;if(inClaude()){try{s=await window.claude.use('sample')}catch(e){}if(!s)return toast('التحليل مش متاح في العرض ده',1)}else if(!getKey())return toast('حط مفتاح الذكاء الاصطناعي الأول أو استخدم زرار النسخ',1);
+busy=true;live='';if(!q)chat=[];chat.pending=q||'';render();
+try{let text;if(s){const r=await s(msgs,{modelTier:'complex',cache:false,onText:({text})=>{live=text;showLive()}});text=r.text}else text=await callAPI(msgs);
+chat=[...msgs,{role:'assistant',content:text}]}catch(e){toast('تعذر التحليل: '+((e&&e.message)||'حاول تاني'),1)}busy=false;chat.pending='';live='';render()}
+async function copyPrompt(){if(!crops().length)return toast('أضف محصول وبيانات الأول',1);const t=buildPrompt();try{await navigator.clipboard.writeText(t);toast('اتنسخ ✅ افتح Claude والصقه')}catch(e){const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy');toast('اتنسخ ✅ افتح Claude والصقه')}catch(x){toast('ما قدرتش أنسخ',1)}a.remove()}}
+function saveKey(){const k=V('ak');if(!/^sk-ant-/.test(k))return toast('المفتاح لازم يبدأ بـ sk-ant-',1);try{localStorage.setItem(KEY,k)}catch(e){}render();toast('اتحفظ المفتاح على الجهاز ده ✅')}
+function vAi(){const M=metrics(),T=M.ملخص_الموسم,claude=inClaude(),k=getKey(),conv=chat.slice(1);
+const kp=`<div class="card"><b>📈 المؤشرات المحسوبة (${esc(M.الموسم)})</b><div class="g3 kpi" style="margin-top:6px"><div><span class="mu">التكلفة</span><b>${fmt(T.إجمالي_التكلفة)}</b></div><div><span class="mu">الإيراد</span><b>${fmt(T.إجمالي_الإيراد)}</b></div><div><span class="mu">العائد</span><b class="${T.الصافي<0?'neg':'pos'}">${T.العائد_على_التكلفة_بالمئة==null?'—':fmt(T.العائد_على_التكلفة_بالمئة)+'%'}</b></div></div>
+${M.المحاصيل.length?`<div class="w" style="margin-top:8px"><table><tr><th>المحصول</th><th>تكلفة/فدان</th><th>كجم/فدان</th><th>تكلفة الكيلو</th><th>التعادل</th><th>المقترح</th><th>متوسط البيع</th><th>العائد</th></tr>${M.المحاصيل.map(c=>`<tr><td>${esc(c.المحصول)}</td><td>${c.التكلفة_للفدان==null?'—':fmt(c.التكلفة_للفدان)}</td><td>${c.الإنتاجية_كجم_للفدان==null?'—':fmt(c.الإنتاجية_كجم_للفدان)}</td><td>${c.تكلفة_الكيلو_الفعلية==null?'—':fmt(c.تكلفة_الكيلو_الفعلية)}</td><td>${c.سعر_التعادل_للكيلو==null?'—':fmt(c.سعر_التعادل_للكيلو)}</td><td>${c.السعر_المقترح_بالهامش==null?'—':fmt(c.السعر_المقترح_بالهامش)}</td><td>${c.متوسط_سعر_البيع==null?'—':fmt(c.متوسط_سعر_البيع)}</td><td class="${(c.العائد_على_التكلفة_بالمئة||0)<0?'neg':'pos'}">${c.العائد_على_التكلفة_بالمئة==null?'—':fmt(c.العائد_على_التكلفة_بالمئة)+'%'}</td></tr>`).join('')}</table></div>`:''}<div class="mu">الأرقام دي محسوبة من سجلاتك بالظبط، والتحليل بيعتمد عليها.</div></div>`;
+const how=claude?'':`<div class="card"><b>🔑 تشغيل التحليل</b>${k?`<div class="mu">مفتاح الذكاء الاصطناعي محفوظ على الجهاز ده.</div><button class="btn alt" onclick="ask('مسح المفتاح من الجهاز؟',()=>{localStorage.removeItem(KEY);render()})">مسح المفتاح</button>`:`<div class="mu">طريقتين: <b>(1) مجاناً:</b> دوس "انسخ طلب التحليل" وافتح تطبيق Claude والصق الرسالة. <b>(2) جوه التطبيق:</b> حط مفتاح API من console.anthropic.com (بيتحاسب حسب الاستخدام، التحليل الواحد بقروش قليلة).</div><label>مفتاح API</label><input id="ak" type="password" autocomplete="off" placeholder="sk-ant-..."><button class="btn alt" onclick="saveKey()">حفظ المفتاح</button>`}<button class="btn alt" onclick="copyPrompt()">📋 انسخ طلب التحليل</button><a class="btn alt" href="https://claude.ai/new" target="_blank" rel="noopener">افتح Claude</a></div>`;
+const can=claude||k;
+return kp+how+`<div class="card"><b>🤖 تحليل احترافي بالذكاء الاصطناعي</b><p class="mu" style="margin:4px 0">تحليل شامل لأداء كل محصول، والتسعير، وأماكن التوفير، والإنتاجية، والسيولة، والشركاء، وخطة عمل. النتائج إرشادية وأسعار السوق تقديرية، راجعها مع السوق ومهندس زراعي.</p>${can?`<button class="btn" onclick="runAi()" ${busy?'disabled':''}>${chat.length?'تحليل جديد':'ابدأ التحليل'}</button>`:''}</div>`+
+(conv.length||busy?`<div class="card" id="out">${conv.map(x=>x.role==='user'?`<div class="q">❓ ${esc(x.content.split('\n\n(جاوب')[0])}</div>`:md(x.content)).join('')}${busy?(chat.pending?`<div class="q">❓ ${esc(chat.pending)}</div>`:'')+'<div id="live"></div>':''}</div>`:'')+
+(chat.length&&can&&!busy?`<div class="card"><b>اسأل عن مشروعك</b><textarea id="aq" rows="2" placeholder="مثال: أبيع الطماطم دلوقتي ولا أستنى؟"></textarea><button class="btn" onclick="const v=V('aq');if(v)runAi(v)">اسأل</button></div>`:'')}
+
+/* ---------- تشغيل ---------- */
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();dp=e;if(tab==='crops')render(true)});
+if(!inClaude()&&'serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('sw.js').catch(()=>{})}
+render();status();connect();
+</script></body></html>
